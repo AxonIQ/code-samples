@@ -18,8 +18,8 @@
 
         <axon.version>5.4.3</axon.version>
         <axoniq-framework.version>5.4.3</axoniq-framework.version>
-        <spring-boot.version>4.2.0</spring-boot.version>
-        <protobuf.version>4.37.0</protobuf.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
+        <protobuf.version>4.37.1</protobuf.version>
         <testcontainers.version>2.0.5</testcontainers.version>
     </properties>
 
